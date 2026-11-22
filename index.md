@@ -9,7 +9,7 @@ I am a Research Economist at the Bank of Portugal and an Adjunct Assistant Profe
 <!-- To add a paper: copy one <div class="paper"> ... </div> block and edit it. -->
 
 <div class="paper" markdown="1">
-**[The Regional Specialization Trade-off](/JMP_LBoehnert.pdf)** <br>
+**[The Regional Specialization Trade-off](https://www.ifo.de/DocDL/cesifo1_wp12798.pdf)** <br>
 [[CESifo Working Paper](https://www.ifo.de/DocDL/cesifo1_wp12798.pdf)] [[JMP Version](/JMP_LBoehnert.pdf)] *(Submitted)*<br>
 *Finalist: 2026 Distinguished CESifo Affiliate Award*
 
